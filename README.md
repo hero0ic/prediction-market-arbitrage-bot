@@ -1,3 +1,9 @@
+forked from realfishsam
+
+# Plans
+
+responsive, high functionality UI dashboard. add compatibility with other US prediction markets that are available via pmxt. update anything outdated.
+
 # Disclaimer: Not financial advice. Educational purposes only.
 
 # Prediction Market Arbitrage Bot
