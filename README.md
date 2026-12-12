@@ -2,7 +2,7 @@ forked from realfishsam
 
 # Plans
 
-responsive, high functionality UI dashboard. add compatibility with other US prediction markets that are available via pmxt. update anything outdated.
+add responsive, high functionality UI dashboard. account for all fees to determine true profitability. update/fix outdated code or any bugs. later add compatibility with other US prediction markets that are available via pmxt
 
 # Disclaimer: Not financial advice. Educational purposes only.
 
